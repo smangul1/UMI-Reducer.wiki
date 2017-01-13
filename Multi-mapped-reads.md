@@ -6,7 +6,7 @@ python collapsePCRduplicates.py SJV076_S1_L001_R1_001_TAGC_chr1_TEST.bam test.ba
 
 Some multi-mapped reads are mapped to the same gene 
 
-For example one read mapped to the following locations of the genome:
+For example one read mapped to the different locations within the same gene:
 
 ```
 9750640_h_0_GATCTCG_TAGC	272	1	37681892	1	36M	ATGTCTCTCTCTGGGGGTGCCATGATCTTCTTGGGA	GGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGCGG	AS:i:0	XN:i:0	XM:i:0	XO:i:0	XG:i:0	NM:i:0	MD:Z:36	YT:Z:UU	XS:A:-	NH:i:4	CC:Z:=	CP:i:37681955	HI:i:0
@@ -22,5 +22,16 @@ And this is the output of gprofiler:
 9750640_h_0_GATCTCG_TAGC,1,CDS,ENSMUSG00000026090,2010300C02Rik,1
 9750640_h_0_GATCTCG_TAGC,1,CDS,ENSMUSG00000026090,2010300C02Rik,1
 9750640_h_0_GATCTCG_TAGC,1,CDS,ENSMUSG00000026090,2010300C02Rik,1
+```
+
+In this case we will assign the read randomly
+
+In case read maps to multiple genes, we use the gene abundance we make a weigted ram=ndom choice
+
+For example this read is maped to 2 genes 
+
+```
+['5640202_h_0_GAATCAT_TAGC', '1', 'UTR3', 'ENSMUSG00000090142', 'Gm15795', '1']
+['5640202_h_0_GAATCAT_TAGC', '1', 'UTR5', 'ENSMUSG00000092563', 'Gm3617', '1']
 ```
 
