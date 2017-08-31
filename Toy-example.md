@@ -53,3 +53,23 @@ GCTA,285,265,20
 python ../collapsePCRduplicates.py SJV085_S1_L001_R1_001_GATC.bam SJV085_S1_L001_R1_001_GATC.out.bam
 ```
 
+The following files are expected to be created
+
+
+```
+SJV085_S1_L001_R1_001_GATC.number_of_reads_stat
+SJV085_S1_L001_R1_001_GATC.out.bam
+SJV085_S1_L001_R1_001_GATC.readLengthBeforePCRduplicates.png
+SJV085_S1_L001_R1_001_GATC.readLengthPCRDuplicatesCollapsed.png
+```
+
+
+SJV085_S1_L001_R1_001_GATC.number_of_reads_stat contains statistics about the number of reads
+
+```
+sample,Number of mapped reads,Number of reads mapped to unique location (UNIQUE reads),Number of reads after collapsing PCR dublicated (each read is present once) 
+SJV085_S1_L001_R1_001_GATC,1612275,1260207,678201
+```
+
+
+
