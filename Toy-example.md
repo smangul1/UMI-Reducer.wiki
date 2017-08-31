@@ -47,5 +47,9 @@ GCTC,1,0,1
 GCTA,285,265,20
 ```
 
+# Collapse PCR dublicates
 
+```
+python ../collapsePCRduplicates.py SJV085_S1_L001_R1_001_GATC.bam SJV085_S1_L001_R1_001_GATC.out.bam
+```
 
