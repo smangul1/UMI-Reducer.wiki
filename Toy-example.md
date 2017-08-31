@@ -11,5 +11,25 @@ You can use it to test the UMI-Reducer
 # Extract reads
 
 ```
-python extractTag.py example/SJV085_raw.fastq.gz example/test/
+python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/
 ```
+
+You expect to see those files in the `splitted_FASTQ` directory
+
+```
+nReadsStat             SJV085_raw_CAGC.fastq  SJV085_raw_GATC.fastq  SJV085_raw_TAGT.fastq
+SJV085_raw_AAGC.fastq  SJV085_raw_CATT.fastq  SJV085_raw_GCAA.fastq  SJV085_raw_TATC.fastq
+SJV085_raw_AATC.fastq  SJV085_raw_CGAT.fastq  SJV085_raw_GCTA.fastq  SJV085_raw_TCCC.fastq
+SJV085_raw_ACGC.fastq  SJV085_raw_CGTT.fastq  SJV085_raw_GCTT.fastq  SJV085_raw_TCGC.fastq
+SJV085_raw_AGCA.fastq  SJV085_raw_CTAG.fastq  SJV085_raw_GGTA.fastq  SJV085_raw_TCGT.fastq
+SJV085_raw_AGCT.fastq  SJV085_raw_CTAT.fastq  SJV085_raw_GTAA.fastq  SJV085_raw_TTAC.fastq
+SJV085_raw_ATAG.fastq  SJV085_raw_CTTA.fastq  SJV085_raw_GTAG.fastq  SJV085_raw_TTGG.fastq
+SJV085_raw_ATCA.fastq  SJV085_raw_GAGC.fastq  SJV085_raw_TACT.fastq  SJV085_raw_TTTA.fastq
+SJV085_raw_ATCG.fastq  SJV085_raw_GATA.fastq  SJV085_raw_TAGC.fastq
+```
+
+ 
+
+```
+
+
