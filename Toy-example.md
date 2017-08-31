@@ -71,5 +71,11 @@ sample,Number of mapped reads,Number of reads mapped to unique location (UNIQUE 
 SJV085_S1_L001_R1_001_GATC,1612275,1260207,678201
 ```
 
+In case you want to save multi-mapped reads use `--m` option
+
+```
+python ../collapsePCRduplicates.py --m SJV085_S1_L001_R1_001_GATC.bam SJV085_S1_L001_R1_001_GATC.out.bam
+```
+
 
 
