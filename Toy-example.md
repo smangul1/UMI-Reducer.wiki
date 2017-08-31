@@ -28,8 +28,24 @@ SJV085_raw_ATCA.fastq  SJV085_raw_GAGC.fastq  SJV085_raw_TACT.fastq  SJV085_raw_
 SJV085_raw_ATCG.fastq  SJV085_raw_GATA.fastq  SJV085_raw_TAGC.fastq
 ```
 
- 
+The statistics per barcode is generated 
 
 ```
+barcode,Total,Good,Bad
+GTAC,1,0,1
+GTAA,1,1,0
+CGAA,1,0,1
+GTAG,1,1,0
+AAAA,1,0,1
+CGAT,340,308,32
+AAAC,1,0,1
+AGTT,1,0,1
+TTAC,1,1,0
+TTAA,1,0,1
+GAAC,1,0,1
+GCTC,1,0,1
+GCTA,285,265,20
+```
+
 
 
