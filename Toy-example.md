@@ -47,6 +47,13 @@ GCTC,1,0,1
 GCTA,285,265,20
 ```
 
+One can specify min and max length of the tag
+
+```
+python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/ -min 10
+```
+
+
 # Collapse PCR dublicates
 
 ```
