@@ -150,7 +150,7 @@ Total number of multi-mapped reads 4393
 
 ## Step 2
 
-``
+```
 python ../gprofilePlus.py --mouse /u/home/s/serghei/code/UMI-Reducer/example/SJV085_S1_L001_R1_001_GATC.out.sort_perCategory/
 
 ```
