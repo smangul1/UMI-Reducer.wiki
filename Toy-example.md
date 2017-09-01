@@ -86,8 +86,64 @@ python ../collapsePCRduplicates.py --m SJV085_S1_L001_R1_001_GATC.bam SJV085_S1_
 
 # Gprofiler
 
+
 ```
-python ../gprofile.py --perCategory --mouse --multi SJV085_S1_L001_R1_001_GATC.out.bam SJV085_gprofile_1.csv
+python ../gprofile.py --perCategory --mouse --multi SJV085_S1_L001_R1_001_GATC.out.sort.bam test
+```
+
+```
+Open bam file SJV085_S1_L001_R1_001_GATC.out.sort.bam
+Mouse annotations are used ...
+Create  /u/home/s/serghei/code/UMI-Reducer/example/SJV085_S1_L001_R1_001_GATC.out.sort_perCategory/
+Directory to save the results   /u/home/s/serghei/code/UMI-Reducer/example/SJV085_S1_L001_R1_001_GATC.out.sort_perCategory/
+Load gene annotations ...
+Load /u/home/s/serghei/code/UMI-Reducer/gprofile/annotations/mouse/bedPrepared/UTR3_NCBIM37_prepared.bed
+Load /u/home/s/serghei/code/UMI-Reducer/gprofile/annotations/mouse/bedPrepared/UTR5_NCBIM37_prepared.bed
+Load /u/home/s/serghei/code/UMI-Reducer/gprofile/annotations/mouse/bedPrepared/CDS_NCBIM37_prepared.bed
+Load /u/home/s/serghei/code/UMI-Reducer/gprofile/annotations/mouse/bedPrepared/geneCoordinates_NCBIM37.bed
+Number of genes in the annotations for chr 1 = 1752
+Number of genes in the annotations for chr 2 = 3459
+Number of genes in the annotations for chr 3 = 1465
+Number of genes in the annotations for chr 4 = 2683
+Number of genes in the annotations for chr 5 = 1816
+Number of genes in the annotations for chr 6 = 1810
+Number of genes in the annotations for chr 7 = 2827
+Number of genes in the annotations for chr 8 = 1518
+Number of genes in the annotations for chr 9 = 1611
+Number of genes in the annotations for chr 10 = 1372
+Number of genes in the annotations for chr 11 = 2809
+Number of genes in the annotations for chr 12 = 1212
+Number of genes in the annotations for chr 13 = 1273
+Number of genes in the annotations for chr 14 = 1531
+Number of genes in the annotations for chr 15 = 1020
+Number of genes in the annotations for chr 16 = 977
+Number of genes in the annotations for chr 17 = 1526
+Number of genes in the annotations for chr 18 = 711
+Number of genes in the annotations for chr 19 = 912
+Number of genes in the annotations for chr X = 2410
+Number of genes in the annotations for chr Y = 21
+Process chr 1
+Process chr 2
+Process chr 3
+Process chr 4
+Process chr 5
+Process chr 6
+Process chr 7
+Process chr 8
+Process chr 9
+Process chr 10
+Process chr 11
+Process chr 12
+Process chr 13
+Process chr 14
+Process chr 15
+Process chr 16
+Process chr 17
+Process chr 18
+Process chr 19
+Process chr X
+Process chr Y
+Total number of multi-mapped reads 4393
 ```
 
 
