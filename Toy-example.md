@@ -84,5 +84,10 @@ In case you want to save multi-mapped reads use `--m` option
 python ../collapsePCRduplicates.py --m SJV085_S1_L001_R1_001_GATC.bam SJV085_S1_L001_R1_001_GATC.out.bam
 ```
 
+# Gprofiler
+
+```
+python ../gprofile.py --perCategory --mouse --multi SJV085_S1_L001_R1_001_GATC.out.bam SJV085_gprofile_1.csv
+```
 
 
