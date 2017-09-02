@@ -155,3 +155,15 @@ python ../gprofilePlus.py --mouse /u/home/s/serghei/code/UMI-Reducer/example/SJV
 
 ```
 
+
+# Issues
+
+```
+[serghei@login1 example]$ grep ENSMUSG00000021782 /u/home/s/serghei/code/UMI-Reducer/example/SJV085_S1_L001_R1_001_GATC.out.sort_perCategory/SJV085_S1_L001_R1_001_GATC.out.sort.13.genomicFeature
+1943766_h_0_GCGGATC_GATC,13,CDS,ENSMUSG00000021782,Dlg5,0
+2702535_h_0_CTAATGG_GATC,13,CDS,ENSMUSG00000021782,Dlg5,0
+[serghei@login1 example]$ grep ENSMUSG00000021782 /u/home/s/serghei/code/UMI-Reducer/example/SJV085_S1_L001_R1_001_GATC.out.sort_perCategory/SJV085_S1_L001_R1_001_GATC.out.sort.14.genomicFeature
+11053285_h_0_AAATCTC_GATC,14,CDS,ENSMUSG00000021782,Dlg5,0
+3052847_h_0_GCCTTCA_GATC,14,CDS,ENSMUSG00000021782,Dlg5,0
+13791551_h_0_TCGCTCT_GATC,14,CDS,ENSMUSG00000021782,Dlg5,0
+```
