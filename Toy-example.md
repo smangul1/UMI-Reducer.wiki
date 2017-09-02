@@ -184,6 +184,13 @@ Y,0,2,0,0,0,0
 Total,167479,456272,7433,8684,13728,17932
 ```
 
+- 2 files per chromosome. 
+
+```
+SJV085_S1_L001_R1_001_GATC.out.sort.10.genomicFeature
+SJV085_S1_L001_R1_001_GATC.out.sort.10.genomicFeature2
+
+
 
 # Issues
 
