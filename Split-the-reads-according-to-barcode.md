@@ -38,7 +38,7 @@ GCTC,1,0,1
 GCTA,285,265,20
 ```
 
-One can specify min and max length of the tag
+One can specify min and max length of the tag (the read sequence itself, without UMI, barcodes or any other supplementary parts)
 
 ```
 python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/ -min 10
