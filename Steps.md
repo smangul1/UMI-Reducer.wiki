@@ -53,3 +53,33 @@ python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/ -min 10
 ```
 ./run.hisat2.tuned.SE.mouse.sh example/splitted_FASTQ/SJV085_raw_TAGC.fastq example/SJV085_raw_TAGC
 ```
+
+
+# Collapse PCR duplicates
+
+
+
+```
+python ../../collapsePCRduplicates.py --m hisat2.tuned_SJV085_raw_TAGC.sort.bam hisat2.tuned_SJV085_raw_TAGC.out.bam
+```
+The following files are expected to be created
+
+
+
+```
+hisat2.number_of_reads_stat
+hisat2.readLengthBeforePCRduplicates.png
+hisat2.readLengthPCRDuplicatesCollapsed.png
+hisat2.tuned_SJV085_raw_TAGC.out.bam
+```
+
+hisat2.number_of_reads_stat contains statistics about the number of reads
+
+```
+sample,Number of mapped reads,Number of reads mapped to unique location (UNIQUE reads),Number of reads after collapsing PCR dublicated (each read is present once) 
+hisat2,374,255,374
+```
+
+
+
+/u/home/s/serghei/project/umi-reducer_NCBIM37
