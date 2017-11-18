@@ -1,3 +1,5 @@
+# 1. Split 
+
 Use extractTag.py to split the reads according to barcode 
 
 
@@ -42,4 +44,12 @@ One can specify min and max length of the tag (the read sequence itself, without
 
 ```
 python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/ -min 10
+```
+
+
+# Map reads
+
+
+```
+/run.hisat2.tuned.SE.sh example/splitted_FASTQ/SJV085_raw_TAGC.fastq example/SJV085_raw_TAGC
 ```
