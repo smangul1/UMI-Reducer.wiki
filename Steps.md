@@ -80,6 +80,9 @@ sample,Number of mapped reads,Number of reads mapped to unique location (UNIQUE 
 hisat2,374,255,374
 ```
 
+# Gprofiler
 
+```
+python ../../gprofiler.py --perCategory --mouse --multi /u/home/s/serghei/collab/code/UMI-Reducer/example/SJV085_raw_TAGC/hisat2.tuned_SJV085_raw_TAGC.out.sort.bam test
+```
 
-/u/home/s/serghei/project/umi-reducer_NCBIM37
