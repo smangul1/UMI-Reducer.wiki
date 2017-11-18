@@ -51,5 +51,5 @@ python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/ -min 10
 
 
 ```
-/run.hisat2.tuned.SE.sh example/splitted_FASTQ/SJV085_raw_TAGC.fastq example/SJV085_raw_TAGC
+./run.hisat2.tuned.SE.mouse.sh example/splitted_FASTQ/SJV085_raw_TAGC.fastq example/SJV085_raw_TAGC
 ```
