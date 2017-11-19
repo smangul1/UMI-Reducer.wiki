@@ -38,6 +38,8 @@ UMI-Reducer is a method for processing and differentiating PCR duplicates from b
 
 # Preprint
 
+Mangul, Serghei, et al.  [UMI-Reducer: Collapsing duplicate sequencing reads via Unique Molecular Identifiers](https://www.biorxiv.org/content/early/2017/01/25/103267)bioRxiv (2017): 103267.
+
 # Presentations
 
 # Contact
