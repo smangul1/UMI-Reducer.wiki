@@ -7,3 +7,7 @@
 * [UMI-Reducer Output](https://github.com/mandricigor/imrep/wiki/ImReP-output)
 * [Additional options](https://github.com/mandricigor/imrep/wiki/Additional-options)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
+* [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
+* [Retired features](https://github.com/svandriesche/UMI-Reducer/wiki)
+
+
