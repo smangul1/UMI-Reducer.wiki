@@ -27,3 +27,9 @@ index="/u/home/s/serghei/project/umi-reducer_NCBIM37/genome"
 
 We have used the setting determined to produce the best mapping by this study [doi:10.1038/nmeth.4106](https://www.nature.com/articles/nmeth.4106). 
 
+Map the reads using this command 
+
+```
+./run.hisat2.tuned.SE.mouse.sh example/toyExample.fastq  example/toyExample_HISAT2/
+```
+
