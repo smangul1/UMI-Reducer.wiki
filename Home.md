@@ -1,7 +1,8 @@
 # Quick Start
 
 
-UMI-Reducer is a computational tool for processing and differentiating PCR duplicates from biological duplicates. UMI-Reducer uses Unique Molecular Identifiers (UMIs) and the mapping position of the read to identify and collapse reads that are technical duplicates. Remaining true biological reads are further used for bias-free estimate of mRNA. 
+UMI-Reducer is a method for processing and differentiating PCR duplicates from biological duplicates and bias-free estimation of mRNA abundance in the sample.
+
 
 Download UMI-Reducer using
 
