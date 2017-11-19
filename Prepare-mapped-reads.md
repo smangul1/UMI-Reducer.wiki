@@ -2,7 +2,7 @@ Here we explain how to prepare mapped reads.
 
 ## Split reads by barcode
 
-Use extractTag.py to split the reads according to barcode
+Use `extractTag.py` to split the reads according to barcode
 
 ```
 python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/
@@ -13,4 +13,16 @@ You expect to see FASTQ files in the splitted_FASTQ directory. This is example o
 
 ## Map reads to the genome
 
+Use `run.hisat2.tuned.SE.mouse.sh` to map reads to the genome
+
+To use the script change those 2 lines:
+
+```
+toolPath="/u/home/h/harryyan/project-eeskin/utilities/hisat2-2.1.0/hisat2"
+index="/u/home/s/serghei/project/umi-reducer_NCBIM37/genome"
+```
+
+where toolPath is the path to hisat2 on your cluster, and index for the genome of interest. You can download it from [here](ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat2/data)
+
+We have used the setting determined to produce the best mapping by this study [doi:10.1038/nmeth.4106](https://www.nature.com/articles/nmeth.4106). 
 
