@@ -5,7 +5,7 @@ Here we explain how to prepare mapped reads.
 Use `extractTag.py` to split the reads according to barcode
 
 ```
-python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/
+python extractTag.py example/toyExample_raw.fastq.gz example/splitted_FASTQ/
 ```
 
 You expect to see FASTQ files in the splitted_FASTQ directory. This is example of the filename of split FASTQ file
@@ -30,6 +30,11 @@ GCTC,1,0,1
 GCTA,285,265,20
 ```
 
+One can specify min and max length of the tag (the read sequence itself, without UMI, barcodes or any other supplementary parts)
+
+```
+python extractTag.py example/toyExample_raw.fastq.gz example/splitted_FASTQ/ -min 10
+```
 
 ## Map reads to the genome
 
