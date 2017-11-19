@@ -1,8 +1,9 @@
 
+# Read length distribution 
 
-* Histograms (saved as png files) showing length distribution of the mapped reads before and after collapsing duplicates. For ribosome profiling, read length is expected to be about 30-40nt. 
+Histograms (saved as png files) showing length distribution of the mapped reads before and after collapsing duplicates. For ribosome profiling, read length is expected to be about 30-40nt. 
 
-
+![Read length distribution before collapsing PCR duplicates ](https://github.com/smangul1/UMI-Reducer/blob/master/figures/toyExample_PCRduplicates_removed.readLengthBeforePCRduplicates.png)
 
 * The file with the extension .number_of_reads_stat is a text file that tallies the number of reads surviving each filtering point of UMI-Reducer. 
 
