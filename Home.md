@@ -25,7 +25,7 @@ Run UMI-Reducer analysis by a single command for the BAM file with mapped reads.
 ./UMI-Reducer.sh example/toyExample.bam 
 ```
 
-Find UMI-Reducer analysis in _toyExample_ directory. Learn more here
+Find UMI-Reducer analysis in _toyExample_ directory. Learn more [here](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-Output)
 
 We also provide scripts and instructions how to prepare mapped reads. Learn more [here](https://github.com/smangul1/UMI-Reducer/wiki/Prepare-mapped-reads)
 
