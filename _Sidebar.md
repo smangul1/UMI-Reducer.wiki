@@ -4,7 +4,7 @@
 )
 * [Prepare mapped reads](https://github.com/smangul1/UMI-Reducer/wiki/Prepare-mapped-reads)
 * [UMI-Reducer Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
-* [UMI-Reducer Output](https://github.com/mandricigor/imrep/wiki/ImReP-output)
+* [UMI-Reducer Output](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-Output)
 * [Additional options](https://github.com/mandricigor/imrep/wiki/Additional-options)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
