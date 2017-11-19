@@ -1,3 +1,5 @@
+![](https://github.com/smangul1/UMI-Reducer/blob/master/figures/umi-reducer-figure.png)
+
 # Quick Start
 
 
