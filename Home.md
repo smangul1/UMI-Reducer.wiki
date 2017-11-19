@@ -25,7 +25,7 @@ Run UMI-Reducer analysis by a single command for the BAM file with mapped reads.
 
 Find UMI-Reducer analysis in _toyExample_ directory. Learn more here
 
-Need to split reads by barcodes, we got you covered. Learn more here
+Additional features, including splitting reads by barcodes and mapping onto the genome are available in UMI-Reducer package. Learn more here
 
 # UMI-Reducer  Tutorial
 
