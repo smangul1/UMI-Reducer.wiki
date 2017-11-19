@@ -5,6 +5,7 @@
 * [How to install UMI-Reducer?](https://github.com/smangul1/UMI-Reducer/wiki/How-to-install-UMI-Reducer%3F
 )
 * [Prepare mapped reads](https://github.com/smangul1/UMI-Reducer/wiki/Prepare-mapped-reads)
+* [Anatomy of the read](https://github.com/smangul1/UMI-Reducer/wiki/Anatomy-of-the-read)
 * [UMI-Reducer Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
 * [UMI-Reducer Output](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-Output)
 * [Additional options](https://github.com/mandricigor/imrep/wiki/Additional-options)
