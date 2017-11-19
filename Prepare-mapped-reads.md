@@ -11,6 +11,26 @@ python extractTag.py example/SJV085_raw.fastq.gz example/splitted_FASTQ/
 You expect to see FASTQ files in the splitted_FASTQ directory. This is example of the filename of split FASTQ file
 `SJV085_raw_AAGC.fastq`. The number of created FASTQ files are equal to number of barcodes
 
+The statistics per barcode is generated
+
+```
+barcode,Total,Good,Bad
+GTAC,1,0,1
+GTAA,1,1,0
+CGAA,1,0,1
+GTAG,1,1,0
+AAAA,1,0,1
+CGAT,340,308,32
+AAAC,1,0,1
+AGTT,1,0,1
+TTAC,1,1,0
+TTAA,1,0,1
+GAAC,1,0,1
+GCTC,1,0,1
+GCTA,285,265,20
+```
+
+
 ## Map reads to the genome
 
 Use `run.hisat2.tuned.SE.mouse.sh` to map reads to the genome
