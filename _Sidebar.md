@@ -1,5 +1,6 @@
 * [Main](https://github.com/smangul1/UMI-Reducer/wiki)
 * [About](https://github.com/smangul1/UMI-Reducer/wiki/About)
+* [What is UMI-Reducer?](https://github.com/smangul1/UMI-Reducer/wiki/What-is-UMI-Reducer%3F)
 * [Quick Start](https://github.com/mandricigor/imrep/wiki/Quick-Start)
 * [How to install UMI-Reducer?](https://github.com/mandricigor/imrep/wiki/How-to-install-ImReP%3F
 )
