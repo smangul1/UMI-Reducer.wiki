@@ -15,6 +15,7 @@ Note: In general case, those 2 figures should be different
 
 # The number of reads surviving each filtering point of UMI-Reducer
 
- The file with the extension .number_of_reads_stat is a text file that tallies the number of reads surviving each filtering point of UMI-Reducer. 
+The file with the extension .number_of_reads_stat is a text file that tallies the number of reads surviving each filtering point of UMI-Reducer. 
 
-* Reads with removed PCR duplicates as saved in BAM `toyExample_PCRduplicates_removed.sort.bam`. The file with the extension .bam (and it's companion .bam.bai) are the result files that can be exported to the IGV browser for viewing mapped reads on the genome (use mm9 version of the mouse genome and download both the .bam and the .bam.bai files).
+# Reads with removed PCR duplicates 
+Reads with removed PCR duplicates as saved in BAM `toyExample_PCRduplicates_removed.sort.bam`. The file with the extension .bam (and it's companion .bam.bai) are the result files that can be exported to the IGV browser for viewing mapped reads on the genome (use mm9 version of the mouse genome and download both the .bam and the .bam.bai files).
