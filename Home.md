@@ -19,7 +19,7 @@ cd UMI-Reducer
 ./install.sh 
 ```
 
-Run UMI-Reducer analysis by a single command for the BAM file with mapped reads. BAM file needs to be indexed (.bai file). The format of read names is described here 
+Run UMI-Reducer analysis by a single command for the BAM file with mapped reads. BAM file needs to be indexed (.bai file). The format of read names is described [here](https://github.com/smangul1/UMI-Reducer/wiki/Format-of-the-read-name) 
 
 ```
 ./UMI-Reducer.sh example/toyExample.bam 
