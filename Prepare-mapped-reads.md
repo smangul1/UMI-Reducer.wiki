@@ -33,7 +33,15 @@ Map the reads using this command
 ./run.hisat2.tuned.SE.mouse.sh example/toyExample.fastq  example/toyExample_HISAT2/
 ```
 
-Mapped reads will be saved in 
+Mapped reads will be saved in `hisat2.tuned_toyExample.sort.bam`
+
+Other files in `example/toyExample_HISAT2/`
+
+```
+hisat2.tuned_toyExample.sort.bam      
+report_toyExample_hisat2.tuned.log
+hisat2.tuned_toyExample.sort.bam.bai
+```
 
 
 You should see this message on the screen 
