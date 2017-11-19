@@ -22,8 +22,8 @@ toolPath="/u/home/h/harryyan/project-eeskin/utilities/hisat2-2.1.0/hisat2"
 index="/u/home/s/serghei/project/umi-reducer_NCBIM37/genome"
 ```
 
-* toolPath is the directory where HISAT2 is installed on your cluster 
-* index is the directory with the genome index. You can download it from [here](ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat2/data)
+* `toolPath` is the directory where HISAT2 is installed on your cluster 
+* `index` is the directory with the genome index. You can download it from [here](ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat2/data)
 
 We have used the setting determined to produce the best mapping by this study [doi:10.1038/nmeth.4106](https://www.nature.com/articles/nmeth.4106). 
 
