@@ -33,3 +33,25 @@ Map the reads using this command
 ./run.hisat2.tuned.SE.mouse.sh example/toyExample.fastq  example/toyExample_HISAT2/
 ```
 
+Mapped reads will be saved in 
+
+
+You should see this message on the screen 
+
+```
+/u/home/s/serghei/collab/code/UMI-Reducer/example/toyExample_HISAT2/report_toyExample_hisat2.tuned.log
+
+Time loading forward index: 00:00:14
+
+
+Time loading reference: 00:00:03
+Multiseed full-index search: 00:00:00
+405 reads; of these:
+  405 (100.00%) were unpaired; of these:
+    31 (7.65%) aligned 0 times
+    255 (62.96%) aligned exactly 1 time
+    119 (29.38%) aligned >1 times
+92.35% overall alignment rate
+Time searching: 00:00:04
+Overall time: 00:00:18
+```
