@@ -8,6 +8,9 @@ Use `extractTag.py` to split the reads according to barcode
 python extractTag.py example/toyExample_raw.fastq.gz example/splitted_FASTQ/
 ```
 
+We assume the following autonomy of the read. 
+
+
 You expect to see FASTQ files in the splitted_FASTQ directory. This is example of the filename of split FASTQ file
 `SJV085_raw_AAGC.fastq`. The number of created FASTQ files are equal to number of barcodes
 
