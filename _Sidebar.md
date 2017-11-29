@@ -12,5 +12,5 @@
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 * [Retired features](https://github.com/svandriesche/UMI-Reducer/wiki)
-
+* [Run across many FASTQ files](https://github.com/smangul1/UMI-Reducer/wiki/Run-across-many-FASTQ-files)
 
