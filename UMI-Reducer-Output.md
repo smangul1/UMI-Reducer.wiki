@@ -27,7 +27,7 @@ Reads with removed PCR duplicates as saved in BAM `toyExample_PCRduplicates_remo
 
 # mRNA abundances
 
-Per  gene number of reads of each category is available in `perGeneSummary` directory. Genes are split by chromoseomes
+Per  gene number of reads of each category is available in `perGeneSummary` directory. Genes are split by chromosomes
 
 ```
 toyExample_PCRduplicates_removed.sort.1.perGeneSummary
