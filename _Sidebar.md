@@ -1,7 +1,7 @@
 * [Main](https://github.com/smangul1/UMI-Reducer/wiki)
 * [About](https://github.com/smangul1/UMI-Reducer/wiki/About)
 * [What is UMI-Reducer?](https://github.com/smangul1/UMI-Reducer/wiki/What-is-UMI-Reducer%3F)
-* [Quick Start](https://github.com/mandricigor/imrep/wiki/Quick-Start)
+* [Quick Start](https://github.com/smangul1/UMI-Reducer/wiki/Quick-Start)
 * [How to install UMI-Reducer?](https://github.com/smangul1/UMI-Reducer/wiki/How-to-install-UMI-Reducer%3F
 )
 * [Prepare mapped reads](https://github.com/smangul1/UMI-Reducer/wiki/Prepare-mapped-reads)
