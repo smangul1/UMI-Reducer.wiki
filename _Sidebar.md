@@ -8,7 +8,7 @@
 * [Format of the read name](https://github.com/smangul1/UMI-Reducer/wiki/Format-of-the-read-name)
 * [UMI-Reducer Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
 * [UMI-Reducer Output](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-Output)
-* [Additional options](https://github.com/mandricigor/imrep/wiki/Additional-options)
+* [Advanced options](https://github.com/smangul1/UMI-Reducer/wiki/Advanced-options)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 * [Retired features](https://github.com/svandriesche/UMI-Reducer/wiki)
