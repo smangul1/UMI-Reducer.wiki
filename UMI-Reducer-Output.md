@@ -27,8 +27,36 @@ Reads with removed PCR duplicates as saved in BAM `toyExample_PCRduplicates_remo
 
 # mRNA abundances
 
+Per  gene number of reads of each category is available in `perGeneSummary` directory. Genes are split by chromoseomes
+
 ```
-perGeneSummary
+toyExample_PCRduplicates_removed.sort.1.perGeneSummary
+toyExample_PCRduplicates_removed.sort.10.perGeneSummary
+toyExample_PCRduplicates_removed.sort.11.perGeneSummary
+toyExample_PCRduplicates_removed.sort.12.perGeneSummary
+toyExample_PCRduplicates_removed.sort.13.perGeneSummary
+toyExample_PCRduplicates_removed.sort.14.perGeneSummary
+toyExample_PCRduplicates_removed.sort.15.perGeneSummary
+toyExample_PCRduplicates_removed.sort.16.perGeneSummary
+toyExample_PCRduplicates_removed.sort.17.perGeneSummary
+toyExample_PCRduplicates_removed.sort.18.perGeneSummary
+toyExample_PCRduplicates_removed.sort.19.perGeneSummary
+toyExample_PCRduplicates_removed.sort.2.perGeneSummary
+toyExample_PCRduplicates_removed.sort.3.perGeneSummary
+toyExample_PCRduplicates_removed.sort.4.perGeneSummary
+toyExample_PCRduplicates_removed.sort.5.perGeneSummary
+toyExample_PCRduplicates_removed.sort.6.perGeneSummary
+toyExample_PCRduplicates_removed.sort.7.perGeneSummary
+toyExample_PCRduplicates_removed.sort.8.perGeneSummary
+toyExample_PCRduplicates_removed.sort.9.perGeneSummary
+toyExample_PCRduplicates_removed.sort.MT.perGeneSummary
+toyExample_PCRduplicates_removed.sort.X.perGeneSummary
+toyExample_PCRduplicates_removed.sort.Y.perGeneSummary
+```
+
+
+
+```
 toyExample_PCRduplicates_removed.sort.10.genomicFeature
 toyExample_PCRduplicates_removed.sort.10.genomicFeature2
 toyExample_PCRduplicates_removed.sort.11.genomicFeature
