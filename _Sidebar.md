@@ -9,8 +9,7 @@
 * [UMI-Reducer Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
 * [UMI-Reducer Output](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-Output)
 * [Advanced options](https://github.com/smangul1/UMI-Reducer/wiki/Advanced-options)
-* [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
-* [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
+* [Previous releases](https://github.com/smangul1/UMI-Reducer/wiki/Previous-releases)
 * [Retired features](https://github.com/svandriesche/UMI-Reducer/wiki)
 * [Run across many FASTQ files](https://github.com/smangul1/UMI-Reducer/wiki/Run-across-many-FASTQ-files)
 
