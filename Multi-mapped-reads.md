@@ -1,4 +1,11 @@
-To consider multi-mapped reads:
+By default, UMI-Reducer will run with multi.mapped option.  To run UMI-Reducer 
+
+
+
+
+
+
+To be removed:
 
 ```
 python collapsePCRduplicates.py SJV076_S1_L001_R1_001_TAGC_chr1_TEST.bam test.bam --m
@@ -35,3 +42,13 @@ For example this read is maped to 2 genes
 ['5640202_h_0_GAATCAT_TAGC', '1', 'UTR5', 'ENSMUSG00000092563', 'Gm3617', '1']
 ```
 
+
+This is an example of uniquely mapped read 
+
+
+```
+998_h_0_TCTGACC_TAGC	16	12	73409679	60	30M	*	0	0	CCCTGTGGCTCCATCCCGGGCACTTCTGGT	DFFCGGGGGFFGGDGGEGGF9GFGGGGGGAS:i:0	XN:i:0	XM:i:0	XO:i:0	XG:i:0	NM:i:0	MD:Z:30	YT:Z:UU	NH:i:1
+
+```
+
+THE MAPQ=60 (clolumn #5). Since different mappers use different MAPQ score to indicate 
