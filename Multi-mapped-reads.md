@@ -34,7 +34,7 @@ r5,10,UTR,ENSMUSG00000001143,3,1
 - Reads 1_h_0_TGTGTAT_TAGC, ,,,.10_h_0_TGTGTAT_TAGC are unique reads assifned to gene ENSMUSG00000001143.  
 - Read 111_h_0_TGTGTAT_TAGC is mapped to a single location (defined as Unique read)  assigned to gene ENSMUSG00000019809.
 
-UMI-reducer first estimate the relative abundance of genes based on Unique reads. In this example : ENSMUSG00000019809 - 9.1%,   ENSMUSG00000001143 - 90.9%. 
+UMI-reducer first estimate the relative abundance of genes based on Unique reads. In this example : ENSMUSG00000019809 - 9.1%,   ENSMUSG00000057002 - 90.9%. 
 
 Multi-mapped reads (r1,r2,r3,r4,r5) will asiigned as follows:
 
