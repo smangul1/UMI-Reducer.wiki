@@ -47,6 +47,13 @@ r2,10,CDS,ENSMUSG00000001143,3,1
 ```
 
 
+- gene counts will look like this 
+```
+ID	geneName	chr	nJunction	nCDS	nUTR3	nUTR5	nUTR_	nIntron	gene.count	gene.count.unique 
+ENSMUSG00000019809	Pex3	10	0	2	0	0	0	0	2	1
+ENSMUSG00000057002	Olfr799	10	0	13	1	0	0	0	14	100
+```
+
 
 
 
