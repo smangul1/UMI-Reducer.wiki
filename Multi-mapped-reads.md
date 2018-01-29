@@ -1,9 +1,4 @@
-# in development
-
-
-
-
-# Examle
+# An example on how we resolve multi-mapped reads
 
 We provide an example of how the multi-mapped reads are assigned 
 
@@ -55,7 +50,7 @@ r2,10,CDS,ENSMUSG00000001143,3,1
 
 
 
-
+# Old stuff
 
 By default, UMI-Reducer will run with multi.mapped option.  To run UMI-Reducer 
 
