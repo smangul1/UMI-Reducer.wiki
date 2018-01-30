@@ -1,10 +1,7 @@
-# An example on how we resolve multi-mapped reads
-
-We provide an example of how the multi-mapped reads are assigned 
+Here we explain how multi-mapped reads are resolved
 
 
-
-An example of a genomic profile, including multi-mapped reads. 
+This is an example of a genomic profile, including multi-mapped reads. 
 
 ```
 readName,chr,category, geneID, geneName, flag_multiMapped
@@ -31,19 +28,35 @@ r4,10,CDS,ENSMUSG00000001143,3,1
 r5,10,UTR,ENSMUSG00000001143,3,1
 ```
 
-- Reads 1_h_0_TGTGTAT_TAGC, ,,,.10_h_0_TGTGTAT_TAGC are unique reads assifned to gene ENSMUSG00000001143.  
-- Read 111_h_0_TGTGTAT_TAGC is mapped to a single location (defined as Unique read)  assigned to gene ENSMUSG00000019809.
+Note, that  the following are mapped to a single location (unique reads)
 
-UMI-reducer first estimate the relative abundance of genes based on Unique reads. In this example : ENSMUSG00000019809 - 9.1%,   ENSMUSG00000057002 - 90.9%. 
+```
+1_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+2_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+3_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+4_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+5_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+6_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+7_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+8_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+9_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+10_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000057002,3,0
+111_h_0_TGTGTAT_TAGC,10,CDS,ENSMUSG00000019809,9,0
+```
+
+Other reads are reads to multiple locations, defined as multi-mapped.
+
+
+UMI-reducer first estimate the relative abundance of genes based on unique reads. In this example : ENSMUSG00000019809 - 9.1%,   ENSMUSG00000057002 - 90.9%. 
 
 Multi-mapped reads (r1,r2,r3,r4,r5) will asiigned as follows:
 
 ```
 r4,10,CDS,ENSMUSG00000019809,9,1
-r5,10,UTR,ENSMUSG00000001143,3,1
-r1,10,CDS,ENSMUSG00000019809,9,1
-r3,10,CDS,ENSMUSG00000001143,3,1
-r2,10,CDS,ENSMUSG00000001143,3,1
+r5,10,UTR,ENSMUSG00000057002,3,1
+r1,10,CDS,ENSMUSG00000057002,9,1
+r3,10,CDS,ENSMUSG00000057002,3,1
+r2,10,CDS,ENSMUSG00000057002,3,1
 ```
 
 
