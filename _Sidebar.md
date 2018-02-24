@@ -6,7 +6,7 @@
 )
 * [Prepare mapped reads](https://github.com/smangul1/UMI-Reducer/wiki/Prepare-mapped-reads)
 * [Format of the read name](https://github.com/smangul1/UMI-Reducer/wiki/Format-of-the-read-name)
-* [UMI-Reducer Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
+* [UMI-Reducer Input](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-input) 
 * [UMI-Reducer Output](https://github.com/smangul1/UMI-Reducer/wiki/UMI-Reducer-Output)
 * [Advanced options](https://github.com/smangul1/UMI-Reducer/wiki/Advanced-options)
 * [Previous releases](https://github.com/smangul1/UMI-Reducer/wiki/Previous-releases)
