@@ -13,3 +13,4 @@
 * [Retired features](https://github.com/svandriesche/UMI-Reducer/wiki)
 * [Run across many FASTQ files](https://github.com/smangul1/UMI-Reducer/wiki/Run-across-many-FASTQ-files)
 * [Multi-mapped reads](https://github.com/smangul1/UMI-Reducer/wiki/Multi-mapped-reads)
+* [Tool development]()
